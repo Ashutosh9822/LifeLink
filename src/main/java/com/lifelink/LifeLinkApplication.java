@@ -1,4 +1,4 @@
-package com.becoder;
+package com.lifelink;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
